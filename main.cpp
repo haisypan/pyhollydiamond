@@ -32,20 +32,30 @@ void max_of_two() {
     (void)m;
 }
 
+void small_factorial() {
+    int result = 1;
+    for (int i = 1; i <= 6; ++i) result *= i;
+    (void)result;
+}
+
+void bit_flip() {
+    unsigned int n = 0b1100u;
+    unsigned int flipped = n ^ 0b1111u;
+    (void)flipped;
+}
+
 extern "C" int lucid_thorn();
-extern "C" void calm_hollow();
-extern "C" void vivid_harbor();
-extern "C" void brisk_delta();
-extern "C" void cedar_vale();
+extern "C" void radiant_willow();
+extern "C" void quiet_signal();
 
 int main() {
     char_frequency();
     count_spaces();
     xor_checksum();
     max_of_two();
-    calm_hollow();
-    vivid_harbor();
-    brisk_delta();
-    cedar_vale();
+    small_factorial();
+    bit_flip();
+    radiant_willow();
+    quiet_signal();
     return lucid_thorn();
 }
